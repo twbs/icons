@@ -90,11 +90,12 @@ Include the icon font stylesheet, then combine the base `bi` class with an icon 
 <i class="bi bi-alarm" aria-hidden="true"></i>
 ```
 
-When your Sass compiler cannot resolve the package's relative font URLs, set the font directory before importing the source:
+When your Sass compiler cannot resolve the package's relative font URLs, configure the font directory when loading the Sass module:
 
 ```scss
-$bootstrap-icons-font-dir: "bootstrap-icons/font/fonts";
-@import "bootstrap-icons/font/bootstrap-icons";
+@use "bootstrap-icons/font/bootstrap-icons" with (
+  $bootstrap-icons-font-dir: "bootstrap-icons/font/fonts"
+);
 ```
 
 See the [icon font guide](https://icons.getbootstrap.com/font/) for class examples and the generated font stylesheet.

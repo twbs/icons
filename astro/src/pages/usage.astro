@@ -115,14 +115,14 @@ const toc: TocEntry[] = [
       />
       <h3>Sass</h3>
       <p>
-        Point the font directory at the installed package before importing the
-        Sass file.
+        Configure the font directory when loading the Sass module.
       </p>
       <CopyBlock
-        label="Sass import"
+        label="Sass module"
         language="scss"
-        code={`$bootstrap-icons-font-dir: "bootstrap-icons/font/fonts";
-@import "bootstrap-icons/font/bootstrap-icons";`}
+        code={`@use "bootstrap-icons/font/bootstrap-icons" with (
+  $bootstrap-icons-font-dir: "bootstrap-icons/font/fonts"
+);`}
       />
     </section>
 
